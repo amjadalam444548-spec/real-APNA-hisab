@@ -1,0 +1,60 @@
+You are an expert Android Gradle and GitHub Actions engineer.
+
+Inspect my existing Apna Hisab Android project and create a complete GitHub Actions workflow.
+
+APP DETAILS:
+App Name: Apna Hisab
+Package: com.apnahisab.app
+Gradle: 8.14.3
+AGP: 8.13.0
+Kotlin: 2.0.21
+Java: 21
+Compile SDK: 36
+Target SDK: 36
+Minimum SDK: 24
+
+PROJECT STRUCTURE:
+
+- android/
+- android/app/
+- android/gradle/
+- package.json
+- package-lock.json
+- capacitor.config.json
+- src/
+- public/
+
+REQUIREMENTS:
+
+1. Create .github/workflows/android.yml.
+2. Trigger on workflow_dispatch and push to main.
+3. Install Node.js 22 and Java JDK 21.
+4. Install Android SDK 36.
+5. Run npm ci.
+6. Run npm run lint only if the script exists.
+7. Run npm run build.
+8. Run npx cap sync android.
+9. Set executable permission for android/gradlew.
+10. Build Debug APK.
+11. Decode the existing JKS keystore securely from GitHub Secrets.
+12. Build signed Release APK and AAB.
+13. Verify APK and AAB signatures.
+14. Upload APK and AAB as GitHub Actions artifacts.
+15. Report errors clearly.
+
+SIGNING SECRETS:
+ANDROID_KEYSTORE_BASE64
+ANDROID_KEYSTORE_PASSWORD
+ANDROID_KEY_ALIAS
+ANDROID_KEY_PASSWORD
+
+IMPORTANT:
+Use the existing android/app/build.gradle.kts signing configuration.
+Do not create another Android project.
+Do not change applicationId.
+Do not modify existing application source code, database, UI, logo or features.
+Do not generate a new keystore.
+Do not use fake credentials or fake Gradle wrapper files.
+
+Inspect existing files before creating or changing anything.
+Return the complete validated android.yml file.
